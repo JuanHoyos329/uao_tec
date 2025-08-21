@@ -1,0 +1,21 @@
+product_id,name,category,brand,unit_price,unit_cost
+1,Apple Laptop 100,Laptops,Apple,1951.0,1341.85
+2,Samsung Laptop 101,Laptops,Samsung,3115.0,2403.91
+3,Lenovo Laptop 102,Laptops,Lenovo,1946.0,1204.25
+4,Logitech Laptop 103,Laptops,Logitech,2985.0,2373.45
+5,Apple Laptop 104,Laptops,Apple,3050.0,2309.5
+6,Apple Smartphone 100,Smartphones,Apple,1561.0,976.6
+7,Samsung Smartphone 101,Smartphones,Samsung,1639.0,1104.95
+8,Lenovo Smartphone 102,Smartphones,Lenovo,1250.0,981.69
+9,Logitech Smartphone 103,Smartphones,Logitech,1581.0,1208.76
+10,Apple Smartphone 104,Smartphones,Apple,1443.0,993.77
+11,Apple Tablet 100,Tablets,Apple,960.0,682.48
+12,Samsung Tablet 101,Tablets,Samsung,781.0,478.57
+13,Lenovo Tablet 102,Tablets,Lenovo,1286.0,934.06
+14,Logitech Tablet 103,Tablets,Logitech,1262.0,948.54
+15,Apple Tablet 104,Tablets,Apple,1160.0,921.2
+16,Apple Accesorio 100,Accesorios,Apple,90.0,65.1
+17,Samsung Accesorio 101,Accesorios,Samsung,145.0,79.56
+18,Lenovo Accesorio 102,Accesorios,Lenovo,162.0,99.9
+19,Logitech Accesorio 103,Accesorios,Logitech,114.0,61.4
+20,Apple Accesorio 104,Accesorios,Apple,37.0,24.82
